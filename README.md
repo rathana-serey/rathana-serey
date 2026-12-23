@@ -18,11 +18,11 @@ Full-stack developer from Cambodia, interested in building useful web applicatio
 
 ## Featured Projects
 
-- [FoodHub](https://github.com/sereyrathana996-prog/food-ecommerce) — Food ordering and e-commerce platform built with Laravel.
-- [Rental Platform](https://github.com/sereyrathana996-prog/rental-platform) — Bilingual peer-to-peer rental platform with bookings and Bakong KHQR payments.
-- [Book Library Management System](https://github.com/sereyrathana996-prog/book-library-management-system) — Full-stack library application built with Spring Boot.
-- [Tour-Trip Booking Website](https://github.com/sereyrathana996-prog/tour-trip-back-sun-2-laravel) — Laravel tour booking website with ABA PayWay integration, built with my internship team.
-- [Portfolio Website](https://github.com/sereyrathana996-prog/portfolio) — My portfolio, built with React and TypeScript.
+- [FoodHub](https://github.com/rathana-serey/food-ecommerce) — Food ordering and e-commerce platform built with Laravel.
+- [Rental Platform](https://github.com/rathana-serey/rental-platform) — Bilingual peer-to-peer rental platform with bookings and Bakong KHQR payments.
+- [Book Library Management System](https://github.com/rathana-serey/book-library-management-system) — Full-stack library application built with Spring Boot.
+- [Tour-Trip Booking Website](https://github.com/rathana-serey/tour-trip-back-sun-2-laravel) — Laravel tour booking website with ABA PayWay integration, built with my internship team.
+- [Portfolio Website](https://github.com/rathana-serey/portfolio) — My portfolio, built with React and TypeScript.
 
 ## GitHub Stats
 
