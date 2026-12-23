@@ -26,12 +26,12 @@ Full-stack developer from Cambodia, interested in building useful web applicatio
 
 ## GitHub Stats
 
-![GitHub stats](https://github-stats-extended.vercel.app/api?username=sereyrathana996-prog&show_icons=true&theme=tokyonight)
+![GitHub stats](https://github-stats-extended.vercel.app/api?username=rathana-serey&show_icons=true&theme=tokyonight)
 
-![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=sereyrathana996-prog&layout=compact&theme=tokyonight)
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=rathana-serey&layout=compact&theme=tokyonight)
 
 ## Connect With Me
 
-- [Portfolio](https://github.com/sereyrathana996-prog/portfolio)
+- [Portfolio](https://github.com/rathana-serey/portfolio)
 - [LinkedIn](https://www.linkedin.com/in/rathana-serey-230071238/)
 - [Email](mailto:sereyrathana996@gmail.com)
