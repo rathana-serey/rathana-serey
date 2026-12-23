@@ -32,6 +32,10 @@ Full-stack developer from Cambodia, interested in building useful web applicatio
 
 ## Connect With Me
 
-- [Portfolio](https://github.com/rathana-serey/portfolio)
-- [LinkedIn](https://www.linkedin.com/in/rathana-serey-230071238/)
+- [Portfolio](https://rathana-portfolio-five.vercel.app)
+- [Telegram](https://t.me/+85581408996)
 - [Email](mailto:sereyrathana996@gmail.com)
+
+---
+
+Thanks for visiting my profile! 😊
