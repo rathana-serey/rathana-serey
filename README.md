@@ -12,7 +12,7 @@ Full-stack developer from Cambodia, interested in building useful web applicatio
 ## Tech Stack
 
 **Frontend:** React, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap, Blade, Livewire, Alpine.js  
-**Backend:** PHP, Laravel, Java, Spring Boot, Express.js, Python(basic)
+**Backend:** PHP, Laravel, Java, Spring Boot, Express.js 
 **Database:** MySQL, PostgreSQL, SQLite  
 **Tools:** Git, GitHub, Postman, Vite
 
